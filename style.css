@@ -388,3 +388,20 @@ footer p { font-size: 0.8rem; color: var(--muted); }
   .reveal { opacity: 1; transform: none; transition: none; }
   .project-card:hover { transform: none; }
 }
+
+/* ── FEATURED PROJECT ── */
+.project-card.featured {
+  grid-column: 1 / -1;
+  border-color: var(--accent);
+  cursor: default;
+}
+.project-card.featured:hover { transform: none; }
+.live-dot {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--green);
+  margin-left: 8px;
+}
+.project-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.project-links .project-link:hover { text-decoration: underline; }
